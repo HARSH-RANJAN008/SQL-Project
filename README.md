@@ -46,3 +46,7 @@ Or open the three files in pgAdmin and execute them in the same order. `schema.s
 ## Notes
 
 The data is fictional and created for demonstration. The project is intentionally small enough to inspect and run locally. To adapt it, update the sample records and business rules (especially which order statuses count as revenue).
+
+## Browser project
+
+The repository also includes a small HTML, CSS, and JavaScript task tracker in [`web-task-tracker`](web-task-tracker/README.md). Open `web-task-tracker/index.html` in a browser to use it; tasks are saved locally in that browser.
